@@ -2,6 +2,10 @@
 
 A website that reads handwritten digits. Upload a photo of a digit from 0 to 9, or draw one on the page, and a neural network trained on MNIST tells you which digit it is and how confident it is.
 
+**Live website: [handwritten-digit-recognizer-nmnu.onrender.com](https://handwritten-digit-recognizer-nmnu.onrender.com)**
+
+The site runs on a free plan that sleeps when idle, so the first visit can take about a minute to load.
+
 ![A photo of a handwritten 3, recognized as a 3](docs/screenshot.png)
 
 ## Features
