@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Handwritten digit recognizer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Which digit did you write?</h1>
+      <p>Upload a photo of one handwritten digit, or draw one here.</p>
+    </header>
+
+    <div class="layout">
+      <section class="card" aria-label="Your digit">
+        <div class="tabs" role="tablist" aria-label="Input method">
+          <button role="tab" id="tab-upload" aria-controls="panel-upload" aria-selected="true">Upload</button>
+          <button role="tab" id="tab-draw" aria-controls="panel-draw" aria-selected="false" tabindex="-1">Draw</button>
+        </div>
+
+        <div role="tabpanel" id="panel-upload" aria-labelledby="tab-upload">
+          <input type="file" id="file" class="visually-hidden" accept="image/png,image/jpeg,image/webp">
+          <label for="file" id="drop" class="surface">
+            <img id="preview" alt="Your uploaded image" hidden>
+            <span id="drop-text"><strong>Choose an image</strong><br>or drop it here<br><small>PNG, JPEG or WebP, up to 5 MB</small></span>
+          </label>
+          <p class="hint">Works best with one digit in dark pen on plain paper.</p>
+        </div>
+
+        <div role="tabpanel" id="panel-draw" aria-labelledby="tab-draw" hidden>
+          <canvas id="canvas" class="surface" width="560" height="560" aria-label="Drawing area. Use a mouse or finger. Keyboard users can upload an image instead."></canvas>
+          <button type="button" id="clear">Clear</button>
+        </div>
+      </section>
+
+      <section class="card" aria-label="Result">
+        <p id="status" role="status">Your result will appear here.</p>
+        <div id="result" hidden>
+          <div class="answer">
+            <div id="digit"></div>
+            <figure>
+              <img id="seen" alt="The cleaned-up 28 by 28 pixel image given to the model" width="84" height="84">
+              <figcaption>What the model saw</figcaption>
+            </figure>
+          </div>
+          <h2>Probability of each digit</h2>
+          <ol id="bars"></ol>
+        </div>
+      </section>
+    </div>
+
+    <footer>Images are processed in memory and are not saved.</footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

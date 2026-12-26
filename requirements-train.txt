@@ -1,0 +1,9 @@
+-r requirements.txt
+torch
+torchvision
+onnx
+onnxscript
+kagglehub
+matplotlib
+pytest
+httpx

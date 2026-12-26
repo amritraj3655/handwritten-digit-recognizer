@@ -1,0 +1,46 @@
+{
+  "seed": 42,
+  "best_val_accuracy": 0.9938,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5406233612407337,
+      "val_accuracy": 0.98
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1534943993286653,
+      "val_accuracy": 0.9652
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.11912062433091077,
+      "val_accuracy": 0.9896
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.08461391611315987,
+      "val_accuracy": 0.9884
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.06492896016673608,
+      "val_accuracy": 0.9904
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.05174027686335824,
+      "val_accuracy": 0.992
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.04501982821551236,
+      "val_accuracy": 0.9938
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.035454068555073305,
+      "val_accuracy": 0.9936
+    }
+  ]
+}

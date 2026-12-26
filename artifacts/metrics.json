@@ -1,0 +1,49 @@
+{
+  "test_accuracy": 0.9959,
+  "test_errors": 41,
+  "per_digit_accuracy": {
+    "0": 0.999,
+    "1": 0.9965,
+    "2": 0.9981,
+    "3": 0.998,
+    "4": 0.9949,
+    "5": 0.9955,
+    "6": 0.9896,
+    "7": 0.9981,
+    "8": 0.9959,
+    "9": 0.9931
+  },
+  "most_confused": [
+    {
+      "actual": 6,
+      "predicted": 1,
+      "count": 5
+    },
+    {
+      "actual": 6,
+      "predicted": 5,
+      "count": 4
+    },
+    {
+      "actual": 9,
+      "predicted": 4,
+      "count": 4
+    },
+    {
+      "actual": 4,
+      "predicted": 9,
+      "count": 3
+    },
+    {
+      "actual": 5,
+      "predicted": 3,
+      "count": 3
+    }
+  ],
+  "simulated_photos": {
+    "samples": 1000,
+    "accuracy": 0.994,
+    "rejected": 0,
+    "raw_accuracy_same_digits": 0.993
+  }
+}
